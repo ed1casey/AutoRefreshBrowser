@@ -1,0 +1,122 @@
+body {
+    font-family: Uncage, sans-serif;
+    padding: 10px;
+    width: 300px;
+}
+
+#instructionLink {
+    color: #008CBA;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#instructionLink:hover {
+    text-decoration: underline;
+}
+
+.instruction-content {
+    font-size: 12px;
+    margin-top: 10px;
+    background-color: #f1f1f1;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 18px;
+}
+
+#refreshForm {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.urlEntry {
+    display: flex;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.urlInput {
+    flex: 1 1 auto;
+    padding: 5px;
+    margin-right: 5px;
+    min-width: 0;
+}
+
+.intervalInput {
+    width: 80px;
+    padding: 5px;
+    margin-right: 5px;
+}
+
+.removeButton {
+    background-color: #f44336; /* Красный цвет */
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+}
+
+#addUrlButton, #toggleButton {
+    padding: 10px;
+    margin-top: 5px;
+}
+
+#addUrlButton {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+
+#toggleButton {
+    background-color: #008CBA;
+    color: white;
+    border: none;
+}
+
+.unitSelect {
+    padding: 5px;
+    margin-right: 5px;
+}
+
+.urlEntry {
+    display: flex;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.urlInput {
+    flex: 2 1 auto;
+    padding: 5px;
+    margin-right: 5px;
+    min-width: 0;
+}
+
+.intervalInput {
+    width: 60px;
+    padding: 5px;
+    margin-right: 5px;
+}
+
+.message {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.message.error {
+    color: red;
+}
+
+.message.success {
+    color: green;
+}
+
+.message.info {
+    color: blue;
+}
+
+
+

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Auto Refresher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>Auto Refresher</h1>
+<!-- Область для сообщений -->
+<div id="message" class="message"></div>
+<form id="refreshForm">
+    <div id="urlContainer">
+        <!-- Поля будут добавляться динамически -->
+    </div>
+    <button type="button" id="addUrlButton">Добавить ссылку</button>
+    <button type="button" id="toggleButton">Запустить</button>
+</form>
+<!-- Ссылка "Инструкция" -->
+<p><a href="#" id="instructionLink">Инструкция</a></p>
+<!-- Блок для памятки -->
+<div id="instructionContent" class="instruction-content" style="display: none;">
+    <ol>
+        <li>Интервал не может быть меньше 30 секунд</li>
+        <li>Одновременно можно обновлять не более 5 ссылок</li>
+        <li>Указывайте корректный и полный URL</li>
+        <li>Если оставите пустые поля и запустите расширение, пустые поля удалятся</li>
+        <li>Пустые поля не удаляются до запуска расширения</li>
+        <li>Если обнаружили какой-то баг — пишите в телеграм @edcasey</li>
+    </ol>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Refresher",
+  "version": "1.0",
+  "description": "Расширение для периодического обновления заданных страниц.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon16.png"
+  },
+  "permissions": [
+    "tabs",
+    "alarms",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
